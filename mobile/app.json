@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "Rabta",
+    "slug": "rabta-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "rabta",
+    "userInterfaceStyle": "automatic",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.rabta.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#7C3AED"
+      },
+      "package": "com.rabta.app"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
